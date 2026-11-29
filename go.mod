@@ -8,19 +8,19 @@ replace github.com/tedsuo/ifrit => github.com/tedsuo/ifrit v0.0.0-20260418191334
 replace github.com/cactus/go-statsd-client => github.com/cactus/go-statsd-client v2.0.2-0.20150911070441-6fa055a7b594+incompatible
 
 require (
-	code.cloudfoundry.org/cfhttp/v2 v2.104.0
-	code.cloudfoundry.org/clock v1.97.0
-	code.cloudfoundry.org/debugserver v0.124.0
-	code.cloudfoundry.org/diego-logging-client v0.134.0
-	code.cloudfoundry.org/eventhub v0.99.0
+	code.cloudfoundry.org/cfhttp/v2 v2.105.0
+	code.cloudfoundry.org/clock v1.98.0
+	code.cloudfoundry.org/debugserver v0.125.0
+	code.cloudfoundry.org/diego-logging-client v0.135.0
+	code.cloudfoundry.org/eventhub v0.100.0
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1
-	code.cloudfoundry.org/lager/v3 v3.96.0
-	code.cloudfoundry.org/locket v1.22.0
-	code.cloudfoundry.org/tlsconfig v0.73.0
+	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/locket v1.23.0
+	code.cloudfoundry.org/tlsconfig v0.74.0
 	github.com/cactus/go-statsd-client v3.2.1+incompatible
 	github.com/cloudfoundry-community/go-uaa v0.5.1
 	github.com/cloudfoundry/dropsonde v1.1.0
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/golang-jwt/jwt/v4 v4.5.2
 	github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d
 	github.com/onsi/ginkgo/v2 v2.34.0
@@ -37,8 +37,8 @@ require (
 )
 
 require (
-	code.cloudfoundry.org/diego-db-helpers v0.26.0 // indirect
-	code.cloudfoundry.org/durationjson v0.99.0 // indirect
+	code.cloudfoundry.org/diego-db-helpers v0.27.0 // indirect
+	code.cloudfoundry.org/durationjson v0.100.0 // indirect
 	code.cloudfoundry.org/go-diodes v0.0.0-20261109092731-97a033397c51 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
@@ -68,6 +68,6 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261118221215-c8830f628b3f // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
